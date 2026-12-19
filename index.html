@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wisdom's-hub — Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="side">
+  <a class="logo" href="#home">Wisdom's<span>-hub</span></a>
+  <nav id="nav"></nav>
+  <div class="side-foot">
+    <button class="qs" id="openPalette"><kbd>⌘K</kbd> Quick search</button>
+    <button class="theme" id="themeBtn" aria-label="Toggle theme"><span id="themeLabel">Dark</span><i class="sw"></i></button>
+    <div class="socials">
+      <a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X">X</a><a href="#" aria-label="GitHub">GH</a>
+    </div>
+    <p class="small">© Wisdom's-hub<br>Built with passion.</p>
+  </div>
+</aside>
+
+<main>
+<!-- HOME -->
+<section class="view" id="v-home">
+  <p class="status"><i class="dot"></i>Available for new opportunities</p>
+  <p class="hey">HEY, I'M WISDOM</p>
+  <h1>I build modern web experiences that are <em>fast, accessible and delightful.</em></h1>
+  <p class="lead">Frontend developer focused on building exceptional digital experiences with clean code and thoughtful UI.</p>
+  <div class="row"><a class="btn primary" href="#projects">View my work</a><a class="btn" href="#contact">Let's talk</a></div>
+
+  <div class="grid2">
+    <div class="card"><h3>About Me</h3>
+      <p>I'm a frontend developer who loves crafting intuitive, high-performance web applications. I enjoy turning complex problems into simple, beautiful and accessible solutions.</p>
+      <p class="meta">Lagos, Nigeria</p><p class="meta"><i class="dot"></i>Available for new opportunities</p></div>
+    <div class="card"><div class="between"><h3>Tech Stack</h3><a class="link" href="#skills">View all skills</a></div>
+      <div class="chips" id="stack"></div></div>
+  </div>
+
+  <div class="between sec"><h2>Featured Projects</h2><a class="link" href="#projects">View all projects</a></div>
+  <div class="grid3" id="featured"></div>
+
+  <div class="cta card">
+    <h2>Let's work together</h2>
+    <p>Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+    <div class="row"><input type="email" id="ctaEmail" placeholder="Your email address" aria-label="Your email address">
+      <button class="btn primary" id="ctaSend">Send message</button>
+      <button class="btn" type="button" data-copy>Copy email</button></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" id="v-about">
+  <h1 class="title">About</h1>
+  <div class="card split"><div>
+    <h3>About Me</h3>
+    <p>I'm a passionate frontend developer who loves creating intuitive, high-performance web applications. I enjoy turning complex problems into simple, beautiful and accessible solutions.</p>
+    <ul class="ticks"><li>Focused on writing clean, maintainable code</li><li>Passionate about user experience and details</li><li>Always learning and exploring new tech</li><li>Open to collaboration and new opportunities</li></ul></div>
+    <div class="portrait" role="img" aria-label="Portrait placeholder">T</div></div>
+  <h3 class="sec">What I value</h3>
+  <div class="grid4">
+    <div class="card"><h4>Simplicity</h4><p>Build simple, intuitive and elegant solutions.</p></div>
+    <div class="card"><h4>Performance</h4><p>Create fast, optimized and scalable apps.</p></div>
+    <div class="card"><h4>Accessibility</h4><p>Build for everyone, without exception.</p></div>
+    <div class="card"><h4>Quality</h4><p>Write clean code and maintain it.</p></div>
+  </div>
+  <blockquote class="card quote">“Good design is obvious. Great design is transparent.” <small>— Joe Sparano</small></blockquote>
+</section>
+
+<!-- PROJECTS -->
+<section class="view" id="v-projects">
+  <h1 class="title">Projects</h1>
+  <div class="tabs" id="filters"></div>
+  <div class="grid2" id="projectGrid"></div>
+</section>
+
+<!-- CASE STUDY -->
+<section class="view" id="v-case">
+  <a class="link" href="#projects">← Back to projects</a>
+  <h1 class="title">Project Case Study</h1>
+  <div class="card split"><div class="shot big"></div><div>
+    <h2>Fintrack</h2><p>Financial analytics dashboard for modern teams and individuals.</p>
+    <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">Recharts</span><span class="chip">PostgreSQL</span></div>
+    <div class="row"><a class="btn" href="https://fintrack-tau-ashen.vercel.app" target="_blank" rel="noopener">Live Demo</a><a class="btn" href="#" aria-disabled="true">GitHub Repo</a></div></div></div>
+  <div class="tabs" id="caseTabs"></div>
+  <div class="card" id="caseBody"></div>
+</section>
+
+<!-- SKILLS -->
+<section class="view" id="v-skills">
+  <h1 class="title">Skills</h1>
+  <div class="grid2" id="skillGrid"></div>
+  <div class="card learn"><h3>Always learning</h3><p>I'm always exploring new technologies and improving my craft.</p></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="view" id="v-experience">
+  <h1 class="title">Experience</h1>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact">
+  <h1 class="title">Contact</h1>
+  <div class="grid2">
+    <form class="card" id="form">
+      <h3>Let's talk</h3><p>Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+      <label>Your name<input name="name" required placeholder="Enter your name"></label>
+      <label>Your email<input name="email" type="email" required placeholder="Enter your email"></label>
+      <label>Your message<textarea name="msg" rows="5" required placeholder="Tell me about your project..."></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p class="meta" id="formNote" role="status"></p>
+    </form>
+    <div>
+      <div class="card"><p class="meta">Email</p><div class="between"><strong>hello@wisdomshub.dev</strong><button class="btn sm" data-copy>Copy</button></div></div>
+      <div class="card"><p class="meta">Location</p><strong>Lagos, Nigeria</strong></div>
+      <div class="card"><p class="meta"><i class="dot"></i>Available for new opportunities</p><p>Let's build something amazing together.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="pal-wrap" id="pal" hidden>
+  <div class="pal" role="dialog" aria-label="Command palette">
+    <input id="palInput" placeholder="Type a command or search..." aria-label="Search commands" autocomplete="off">
+    <ul id="palList"></ul>
+    <p class="tip">Tip: Use ↑ ↓ to navigate, Enter to select, Esc to close</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
